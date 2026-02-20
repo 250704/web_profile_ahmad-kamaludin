@@ -1,0 +1,177 @@
+﻿<!doctype html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Ahmad | Kamaludin</title>
+    <meta
+      name="description"
+      content="Web profile modern, simple, clean, dan profesional." />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="site-header" id="top">
+      <nav class="nav container" aria-label="Navigasi utama">
+        <a class="brand" href="#welcome" aria-label="Kembali ke beranda">A</a>
+        <input
+          type="checkbox"
+          id="nav-toggle"
+          class="nav-toggle"
+          aria-label="Buka menu navigasi" />
+        <label class="menu-toggle" for="nav-toggle" aria-label="Toggle menu">
+          <span></span>
+          <span></span>
+          <span></span>
+        </label>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#welcome" class="nav-link active">Welcome</a></li>
+          <li><a href="#profile" class="nav-link">Profile</a></li>
+          <li><a href="#works" class="nav-link">Portfolio</a></li>
+          <li><a href="#contact" class="nav-link">Kontak</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <main>
+      <section id="welcome" class="section hero">
+        <div class="container hero-grid">
+          <div class="hero-copy reveal">
+            <h1>Selamat Datang Di Web Profile Ahmad Kamaludin</h1>
+            <p class="lead">
+              Halo, saya Ahmad Kamaludin. Saya fokus membangun produk web yang rapi,
+              cepat, dan mudah digunakan untuk personal branding maupun bisnis.
+            </p>
+            <div class="hero-actions">
+              <a class="btn btn-primary" href="#profile">Lihat Profile</a>
+              <a class="btn btn-ghost" href="#contact">Hubungi Saya</a>
+            </div>
+          </div>
+
+          <div class="hero-visual reveal" aria-hidden="true">
+            <div class="glass-card">
+              <div class="avatar-wrap">
+                <img
+                  src="img/akmal1-nobg.png"
+                  alt="Foto Akmal"
+                  class="profile-photo" />
+              </div>
+              <div class="mini-stats">
+                <div>
+                  <strong>3+</strong>
+                  <span>Tahun Belajar</span>
+                </div>
+                <div>
+                  <strong>20+</strong>
+                  <span>Project</span>
+                </div>
+                <div>
+                  <strong>100%</strong>
+                  <span>Semangat</span>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="profile" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="kicker">Tentang Saya</h2>
+          </div>
+          <div class="profile-grid reveal">
+            <article class="card">
+              <h3>Ringkas</h3>
+              <p>
+                Saya mahasiswa yang tertarik pada pengembangan frontend dan
+                backend. Saya senang merancang UI modern, menulis kode bersih,
+                dan fokus pada performa aplikasi.
+              </p>
+            </article>
+            <article class="card">
+              <h3>Keahlian</h3>
+              <ul class="pill-list">
+                <li>HTML5</li>
+                <li>CSS3</li>
+                <li>JavaScript</li>
+                <li>Laravel</li>
+                <li>MySQL</li>
+                <li>Git</li>
+              </ul>
+            </article>
+            <article class="card">
+              <h3>Target</h3>
+              <p>
+                Membangun solusi digital yang memberikan pengalaman pengguna
+                yang nyaman, visual yang konsisten, dan alur kerja yang efisien.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="works" class="section section-soft">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="kicker">Portfolio</h2>
+          </div>
+          <div class="works-grid reveal">
+            <article class="work-card">
+              <h3>Landing Page Produk</h3>
+              <p>Desain responsif dengan konversi tinggi dan loading cepat.</p>
+            </article>
+            <article class="work-card">
+              <h3>Sistem Akademik</h3>
+              <p>Dashboard data mahasiswa dengan akses role-based.</p>
+            </article>
+            <article class="work-card">
+              <h3>Company Profile</h3>
+              <p>Tampilan profesional untuk meningkatkan kepercayaan brand.</p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="contact" class="section">
+        <div class="container">
+          <div class="section-head reveal">
+            <h2 class="kicker">Hubungi Saya</h2>
+          </div>
+          <div class="contact-grid reveal">
+            <a href="mailto:emailkamu@example.com" class="contact-card">
+              <span>Email</span>
+              <strong>emailkamu@example.com</strong>
+            </a>
+            <a
+              href="https://wa.me/6281234567890"
+              class="contact-card"
+              target="_blank"
+              rel="noopener noreferrer">
+              <span>WhatsApp</span>
+              <strong>+62 812-3456-7890</strong>
+            </a>
+            <a
+              href="https://www.linkedin.com"
+              class="contact-card"
+              target="_blank"
+              rel="noopener noreferrer">
+              <span>LinkedIn</span>
+              <strong>linkedin.com/in/username</strong>
+            </a>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="container">
+        <p>&copy; 2026 Akmal. All rights reserved.</p>
+      </div>
+    </footer>
+  </body>
+</html>
